@@ -1,0 +1,18 @@
+WALHALLA KI – Startseite 3.11
+
+Installation in GitHub:
+1. ZIP entpacken.
+2. Vier Dateien (index.html, ragnarok-vollversion.mp3,
+   ragnarok-albumcover.jpg und walhalla-logo.png) in das Hauptverzeichnis
+   des vorhandenen GitHub-Pages-Repositories walhalla-ki hochladen.
+3. Vorhandene index.html ersetzen, andere Seiten und Dateien nicht löschen.
+4. Commit speichern und GitHub Pages fertig bereitstellen lassen.
+5. Startseite auf Smartphone und PC öffnen, den Song starten und Edda-Links testen.
+
+Alle bisherigen Unterseiten und Bilder bleiben an ihren vorhandenen Orten.
+Die Audiodatei ist die unveränderte vollständige Albumversion (4:28).
+Die übrigen Albumtitel werden mit diesem Update nicht veröffentlicht.
+
+Hinweis: Der Browser-Audioplayer benötigt keine externe Plattform und startet
+nicht automatisch. Eine öffentlich abspielbare MP3 lässt sich technisch auch
+speichern; das Ausblenden der Download-Schaltfläche ist kein Kopierschutz.
